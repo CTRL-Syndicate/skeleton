@@ -1,7 +1,6 @@
 [project]
 name = "skeleton"
-version = {file = "version.txt"}
-description = "Default template for PDM package"
+description = "A modern C++ project template featuring integrated build and dependency management."
 authors = [
     {name = "Tobias Winter", email = "tobias@ctrl-syndicate.de"},
 ]
@@ -10,10 +9,5 @@ requires-python = ">=3.12"
 readme = "README.md"
 license = {text = "MIT"}
 
-[build-system]
-requires = ["pdm-backend"]
-build-backend = "pdm.backend"
-
-
 [tool.pdm]
-distribution = true
+distribution = false
