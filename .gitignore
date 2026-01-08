@@ -1,0 +1,4 @@
+/.pdm/*
+/__pycache__/
+/.venv/
+/.pdm-python
